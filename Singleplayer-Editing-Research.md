@@ -24,4 +24,8 @@ This connects to my map, as strange things happened with Robert, like laughing b
 
 This connects to my map because I am basing my map off of it, it being a seemingly normal game, only for strange things to happen upon playing.
 # Reference Breakdown
+<img width="1014" alt="Screenshot 2023-11-09 at 2 59 58 PM" src="https://github.com/TameZombie510/QuakeCreator/assets/129619703/e2b86bd6-696d-4fb1-ace5-dcd9f161b615">
+
 # Moodboard
+<img width="1001" alt="Screenshot 2023-11-09 at 2 45 24 PM" src="https://github.com/TameZombie510/QuakeCreator/assets/129619703/935a2c39-f0b3-41bf-afa2-4e83ff7ffa61">
+
