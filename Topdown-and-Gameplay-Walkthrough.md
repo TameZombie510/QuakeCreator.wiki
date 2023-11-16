@@ -1,5 +1,4 @@
-# Topdown and Gameplay Walkthrough
-## The Ending
+# The Ending
 
 <img width="895" alt="Screenshot 2023-11-15 at 1 56 10 PM" src="https://github.com/TameZombie510/QuakeCreator/assets/129619703/401cd078-d7ec-45c2-94d9-c1b4615c66a5">
 
@@ -10,7 +9,7 @@
 1. The player enters the room, and the door locks behind them trapping them in. The entity then says that all the enemies wanted to do was warn them of what comes next.
 1. When the player walks to the center of the room, the floor below their opens up, leaving them to plummet down into the portal at the end of the level, signifying that the entity has taken their soul, trapping them in the level forever. 
 
-## The Change 
+# The Change 
 
 <img width="894" alt="Screenshot 2023-11-15 at 1 58 05 PM" src="https://github.com/TameZombie510/QuakeCreator/assets/129619703/6dc44032-2e23-4b11-b1e4-1bcda5f5681d"> 
 
