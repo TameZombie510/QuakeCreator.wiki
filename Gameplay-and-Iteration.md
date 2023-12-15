@@ -14,7 +14,7 @@ In rooms like this one, the bodies of players, enforcers, and grunts are suppose
 Since the previous version of my map, I have updated it. I added the lighting and textures, tweaked a few things, and added some new things. I didn't really get any feedback because my level was acting up because when I changed the name, I didn't delete the old version of the map, so everyone who played my map started in the middle of it and couldn't continue on since they didn't have the necessary weapon, which was two rooms back and those rooms were blocked off because they hadn't been opened from the other side. Since then, I have fixed this error by deleting the old files for my map.
 
 
-## Ending
+## Example Change: Ending
 ### Before 
 ![Screenshot 2023-12-14 at 11 16 36 PM](https://github.com/TameZombie510/QuakeCreator/assets/129619703/794023ff-b8a3-4cef-aecc-70451ee63f81)
 
